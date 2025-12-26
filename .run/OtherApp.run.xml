@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="OtherApp" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+    <module name="spring-boot-4.x-elk-apm.apps.other-app.main" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.elk.otherapp.OtherApp" />
+    <option name="VM_PARAMETERS" value="-javaagent:$PROJECT_DIR$/infrastructure/agents/opentelemetry-javaagent.jar -Dotel.service.name=other-app -Dotel.traces.exporter=otlp -Dotel.metrics.exporter=otlp -Dotel.exporter.otlp.endpoint=http://localhost:8200 -Dotel.logs.exporter=otlp " />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

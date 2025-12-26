@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: main-app
+  profiles:
+    active: prod,common
+  datasource:
+    url: jdbc:h2:mem:main_app_db?MODE=PostgreSQL&DB_CLOSE_DELAY=-1

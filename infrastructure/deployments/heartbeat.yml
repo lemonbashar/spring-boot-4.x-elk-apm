@@ -1,0 +1,18 @@
+heartbeat.monitors:
+  - type: http
+    id: main-app-health
+    name: Main App Health
+    schedule: '@every 10s'
+    urls:
+      - http://192.168.0.241:8080/actuator/health
+    check.response.status: 200
+  - type: http
+    id: other-app-health
+    name: Other App Health
+    schedule: '@every 10s'
+    urls:
+      - http://192.168.0.241:8081/actuator/health
+    check.response.status: 200
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch:9200"]

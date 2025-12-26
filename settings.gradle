@@ -1,0 +1,5 @@
+rootProject.name = 'spring-boot-4.x-elk-apm'
+
+include(':apps:main-app')
+include(':apps:other-app')
+include(':common-libs')

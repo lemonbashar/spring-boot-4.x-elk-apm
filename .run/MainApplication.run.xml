@@ -1,0 +1,16 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MainApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="spring-boot-4.x-elk-apm.apps.main-app.main" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.elk.mainapp.MainApplication" />
+    <option name="VM_PARAMETERS" value="-javaagent:$PROJECT_DIR$/infrastructure/agents/opentelemetry-javaagent.jar -Dotel.service.name=main-app -Dotel.traces.exporter=otlp -Dotel.metrics.exporter=otlp -Dotel.exporter.otlp.endpoint=http://localhost:8200 -Dotel.logs.exporter=otlp " />
+    <extension name="coverage">
+      <pattern>
+        <option name="PATTERN" value="com.bigtheta.bp.mainapp.*" />
+        <option name="ENABLED" value="true" />
+      </pattern>
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
